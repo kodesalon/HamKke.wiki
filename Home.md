@@ -23,3 +23,4 @@
 * [젠킨스 파이프라인 생성](https://gabby-oval-183.notion.site/git-clone-build-7f30fbbe1239455ea2d476c51a5ff2b9)
 * [SonarQube 를 젠킨스 파이프라인에 적용](https://gabby-oval-183.notion.site/e86a9cf481b540f493d1e27c4b3a4ba4)
 * [LogBack 커스터 마이징 설정](https://gabby-oval-183.notion.site/Log-Back-29a377aea7cd40c296f657dde3250343)
+* [application.yml 작성기 - datasource와 jpa 설정](https://gabby-oval-183.notion.site/yml-29c6de0bc19e4ecb85bec6f39d68535c)
