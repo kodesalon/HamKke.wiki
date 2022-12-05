@@ -16,8 +16,18 @@
 - Jenkins
 - RDS 
 - SonarQube
-
 ---
+## git 전략 설명
+
+>[git 전략 차트 - figmaJam](https://www.figma.com/file/pWhup6DNAiKvOSP7AsUQ0a/git-%EC%A0%84%EB%9E%B5?node-id=0%3A1&t=DQybkWddb7vKQQJd-1)
+
+![image](https://user-images.githubusercontent.com/26710955/205647149-93e98be8-4a2d-4ea6-a8d3-bc4e03c95411.png)
+
+![스크린샷 2022-12-05 오후 10 20 26](https://user-images.githubusercontent.com/26710955/205647214-d41cf0a8-c5a9-4d4b-bff7-60b3e2bc7730.png)
+         
+![스크린샷 2022-12-05 오후 10 20 41](https://user-images.githubusercontent.com/26710955/205647239-87e3e54d-8fa2-4d7b-83e2-c35650849126.png)
+
+
 ### 프로젝트를 진행하면서 이슈 해결 과정
 * [CI/CD 와 젠킨스 적용](https://gabby-oval-183.notion.site/d0cd1284209041888325f29f57c50227)
 * [젠킨스 파이프라인 생성](https://gabby-oval-183.notion.site/git-clone-build-7f30fbbe1239455ea2d476c51a5ff2b9)
