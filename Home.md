@@ -35,3 +35,4 @@
 * [LogBack 커스터 마이징 설정](https://gabby-oval-183.notion.site/Log-Back-29a377aea7cd40c296f657dde3250343)
 * [application.yml 작성기 - datasource와 jpa 설정](https://gabby-oval-183.notion.site/yml-29c6de0bc19e4ecb85bec6f39d68535c)
 * [JPA metamodel must not be empty! 해결기](https://gabby-oval-183.notion.site/49fd286775ff4b56aa078005c4a162eb)
+* [세션과 쿠키 그리고 토큰](https://gabby-oval-183.notion.site/1dfedfcd0edd48bdb5439e604f73838c)
