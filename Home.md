@@ -36,3 +36,5 @@
 * [application.yml 작성기 - datasource와 jpa 설정](https://gabby-oval-183.notion.site/yml-29c6de0bc19e4ecb85bec6f39d68535c)
 * [JPA metamodel must not be empty! 해결기](https://gabby-oval-183.notion.site/49fd286775ff4b56aa078005c4a162eb)
 * [세션과 쿠키 그리고 토큰](https://gabby-oval-183.notion.site/1dfedfcd0edd48bdb5439e604f73838c)
+* [프로젝트 CD 적용기  1-  RDS 생성 및 ec2 연결](https://gabby-oval-183.notion.site/CD-1-RDS-ec2-31e64edb1830408eb4987f3d9fea5069)
+* [프로젝트 CD 적용기 2- 젠킨스 파이프라인 작성](https://gabby-oval-183.notion.site/CD-2-80f4d9aea1144034be7248c7535f2d24) 
